@@ -468,8 +468,12 @@ const MODULOS = [
         nombre: "Cómo funciona una petición HTTP",
         descripcion: "Todo empieza cuando escribes una URL en el navegador, por ejemplo https://vampysec.github.io/Vsec/. Primero el navegador pregunta al DNS qué IP tiene ese dominio, luego abre una conexión TCP con el servidor y, como es HTTPS, negocia el cifrado TLS. Después envía la petición, que tiene tres partes: la línea de petición con el método, la ruta y la versión, por ejemplo GET /Vsec/ HTTP/1.1, los encabezados como Host, User-Agent y Cookie, y el cuerpo, que en un GET va vacío. El servidor responde con su línea de estado, por ejemplo HTTP/1.1 200 OK, sus encabezados como Content-Type y Set-Cookie, y el cuerpo, que es el HTML de la página. El navegador lee ese HTML, pide los archivos que faltan como CSS e imágenes, y dibuja la página. Puedes ver una petición real con la herramienta curl, por ejemplo curl -I https://vampysec.github.io/Vsec/ te muestra solo los encabezados de la respuesta, y ahí se ve el código 200, el servidor y el tipo de contenido. Los métodos más usados son GET para pedir datos, POST para enviar datos como un login, PUT para actualizar y DELETE para borrar. Cada petición es independiente: el servidor no recuerda la anterior a menos que uses cookies o sesiones, de eso tratan los siguientes temas.",
         url: "https://res.cloudinary.com/ioskfdgz/video/upload/v1795886122/peticion_http.mp4",
-        url: ""
         
+        
+      },
+      {
+        descripcion: "ejemplo",
+        url: ""
       },
       {
         nombre: "Códigos de estado HTTP",
