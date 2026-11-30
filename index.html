@@ -537,6 +537,16 @@ const MODULOS = [
       descripcion: "Guía de inglés técnico para hacking ético: los términos más relevantes de redes, sistemas operativos, scripting, web y hacking ético, con su significado en español y un ejemplo corto de cada uno.",
       archivo: "Inglés Técnico para Hacking Ético.pdf"
     },
+    entorno: {
+      titulo: "Antes de las fases: el entorno controlado",
+      puntos: [
+        "Un entorno controlado es un lugar donde tú eres el dueño de todo lo que tocas: tus propias máquinas, tus máquinas virtuales y el laboratorio de la academia. Ahí puedes practicar sin afectar a nadie más.",
+        "Nada de lo que se estudia en este módulo se aplica fuera de un entorno controlado. La teoría no demuestra nada contra sistemas reales: para demostrar hace falta permiso.",
+        "Ese permiso tiene que ser por escrito y con el alcance definido: qué sistemas entran, en qué fechas, qué se puede hacer y qué no. Sin ese papel, no hay práctica, solo teoría.",
+        "La práctica de este módulo se hace en el laboratorio (vampysec/lab), en máquinas virtuales como Kali o Metasploitable, y en tu propia red. Nunca contra sistemas ajenos, ni para probar, ni aunque creas que no pasa nada.",
+        "Salirse del alcance es lo que convierte un ejercicio legal en un problema: hacerlo sin permiso es delito, aunque no robes nada ni rompas nada. El hacker es ético o no es hacker; los demás son delincuentes."
+      ]
+    },
     videos: [
       {
         nombre: "Fase 1 – Reconocimiento",
@@ -629,6 +639,15 @@ function pintarContenido(){
           <h3>📘 ${m.libro.titulo}</h3>
           <p style="color:#8b949e; font-size:14px; margin-bottom:12px;">${m.libro.descripcion}</p>
           <a class="btn" href="${m.libro.archivo}" download>⬇ Descargar el libro (PDF)</a>
+        </div>
+      `;
+    }
+
+    if (m.entorno) {
+      html += `
+        <div class="card">
+          <h3>🛡️ ${m.entorno.titulo}</h3>
+          ${m.entorno.puntos.map(p => `<div class="teoria"><p>${p}</p></div>`).join('')}
         </div>
       `;
     }
